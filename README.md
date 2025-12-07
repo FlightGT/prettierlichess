@@ -30,6 +30,20 @@ The extension is not published in the Apple Store, but it is possible to get it 
 To install the extension, go to the official website for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/prettier-lichess) or [Chrome](https://chrome.google.com/webstore/detail/prettier-lichess/epgnobcgnmchnhgkgpedebbmhbblfcob). Set Lichess to dark background to have the best compatibility with prettierlichess. \
 With the pop-up you can then customise the colours and choose themes. Have fun!
 
+### Download the Stylus stylesheet directly
+
+If you only want the userstyle version of the theme, download `res/prettierlichess.styl` from this repository and import it into the [Stylus browser extension](https://add0n.com/stylus.html):
+
+```bash
+# download the raw Stylus file from GitHub
+curl -L https://raw.githubusercontent.com/prettierlichess/prettierlichess/master/res/prettierlichess.styl \
+  -o prettierlichess.styl
+
+# then open the Stylus dashboard and use "Import" to load prettierlichess.styl
+```
+
+You can also open the file directly in the repository (`res/prettierlichess.styl`) and choose the **Raw** button to save it from your browser.
+
 ## Community Themes
 
 Check out the community driven theme library [here](https://github.com/algertc/prettierlichess-themes).
